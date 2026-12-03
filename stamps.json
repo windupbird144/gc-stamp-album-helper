@@ -102,7 +102,12 @@
       "And you have won.... a can of beans :(",
       "stamp_island_tombola.gif"
     ],
-    ["Mystery Island Kiko Stamp", 101, "Kiko, kiko!", "stamp_island_kiko.gif"],
+    [
+      "Mystery Island Kiko Stamp",
+      101,
+      "Kiko, kiko!",
+      "stamp_island_kiko.gif"
+    ],
     [
       "Island Music Stamp",
       70,
@@ -121,7 +126,12 @@
       "You won't find many of these at the collector fair!",
       "stamp_misprint1.gif"
     ],
-    ["Upside Down Island Acara Stamp", 99, "Doh!", "stamp_misprint2.gif"],
+    [
+      "Upside Down Island Acara Stamp",
+      99,
+      "Doh!",
+      "stamp_misprint2.gif"
+    ],
     [
       "One Hundred Million Neopoint Stamp",
       99,
@@ -208,7 +218,12 @@
       "A real gargapple is flattened and dried in order to make this stamp.",
       "stamp_space_food.gif"
     ],
-    ["N4 Bot Stamp", 80, "Hello!", "stamp_space_n4bot.gif"],
+    [
+      "N4 Bot Stamp",
+      80,
+      "Hello!",
+      "stamp_space_n4bot.gif"
+    ],
     [
       "Blarthrox Stamp",
       80,
@@ -579,7 +594,12 @@
       "Oops, I am sure they meant Neopoints instead of... whatever that is!",
       "stamp_hal_meucapound.gif"
     ],
-    ["Holographic Magax Stamp", 99, "Magax", "stamp_hal_magax.gif"],
+    [
+      "Holographic Magax Stamp",
+      99,
+      "Magax",
+      "stamp_hal_magax.gif"
+    ],
     [
       "Foil Slorg Stamp",
       99,
@@ -702,7 +722,12 @@
       "Wow... so this is what Jelly world looks like!",
       "stamp_jelly_world.gif"
     ],
-    ["Usukiland Stamp", 88, "Usuki! Usuki! Usuki!", "sta_usukiland.gif"],
+    [
+      "Usukiland Stamp",
+      88,
+      "Usuki! Usuki! Usuki!",
+      "sta_usukiland.gif"
+    ],
     [
       "Super Bright Rainbow Pool Stamp",
       89,
@@ -741,7 +766,12 @@
       "NeoQuest is a very popular game in Neopia, and can be exceedingly frustrating towards the higher levels.",
       "stamp_nq_logo.gif"
     ],
-    ["NeoQuest Hero Stamp", 98, "The hero of NeoQuest!!!", "stamp_nq_hero.gif"],
+    [
+      "NeoQuest Hero Stamp",
+      98,
+      "The hero of NeoQuest!!!",
+      "stamp_nq_hero.gif"
+    ],
     [
       "Jahbal Stamp",
       98,
@@ -1082,7 +1112,12 @@
       "One of many loyal Moehog warriors that fought for the freedom of Darigan.",
       "stamp_meridell_darmoehog.gif"
     ],
-    ["Boris Stamp", 90, "Yikes! He is scary!", "sta_bfm_lastone.gif"],
+    [
+      "Boris Stamp",
+      90,
+      "Yikes! He is scary!",
+      "sta_bfm_lastone.gif"
+    ],
     [
       "Draik Guard Stamp",
       84,
@@ -1277,7 +1312,12 @@
       "Nobody knows how it got there or who made it but it is very impressive.",
       "sta_kacheeksphinx.gif"
     ],
-    ["Tug Of War Stamp", 79, "Heave... heave... splash!", "sta_tugowar.gif"],
+    [
+      "Tug Of War Stamp",
+      79,
+      "Heave... heave... splash!",
+      "sta_tugowar.gif"
+    ],
     [
       "Fruit Machine Stamp",
       80,
@@ -1466,7 +1506,12 @@
       "It's your colourful flexible friend (unless it takes something from you that is).",
       "sta_rainbowhand.gif"
     ],
-    ["Dark Battle Duck Stamp", 98, "Quack!", "sta_darkduck.gif"],
+    [
+      "Dark Battle Duck Stamp",
+      98,
+      "Quack!",
+      "sta_darkduck.gif"
+    ],
     [
       "Battle Slices Stamp",
       99,
@@ -1474,7 +1519,7 @@
       "sta_bd_slices.gif"
     ]
   ],
-"11": [
+  "11": [
     [
       "Silver Babaa Coin",
       95,
@@ -1929,8 +1974,8 @@
       "This mighty beast is the ultimate bad guy and the perfect stamp to complete your collection.",
       "sta_nq2_terask.gif"
     ]
- ],
- "15" : [
+  ],
+  "15": [
     [
       "Grundo Veggieballs Coin",
       89,
@@ -2081,159 +2126,463 @@
       "You would be scowling too if your evil plans were foiled constantly.",
       "coi_sloth_scowl.gif"
     ]
- ],
+  ],
   "16": [
     [
-        "Angry Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_1.gif"
+      "Angry Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_1.gif"
     ],
     [
-        "Sinister Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_2.gif"
+      "Sinister Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_2.gif"
     ],
     [
-        "Ugly Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_3.gif"
+      "Ugly Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_3.gif"
     ],
     [
-        "Screaming Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_4.gif"
+      "Screaming Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_4.gif"
     ],
     [
-        "Horned Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_5.gif"
+      "Horned Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_5.gif"
     ],
     [
-        "Infernal Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_6.gif"
+      "Infernal Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_6.gif"
     ],
     [
-        "Burning Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_7.gif"
+      "Burning Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_7.gif"
     ],
     [
-        "Mini Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_8.gif"
+      "Mini Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_8.gif"
     ],
     [
-        "Silent Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_9.gif"
+      "Silent Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_9.gif"
     ],
     [
-        "Monstrous Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_10.gif"
+      "Monstrous Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_10.gif"
     ],
     [
-        "Tusked Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_11.gif"
+      "Tusked Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_11.gif"
     ],
     [
-        "Hairy Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_12.gif"
+      "Hairy Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_12.gif"
     ],
     [
-        "Painted Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_13.gif"
+      "Painted Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_13.gif"
     ],
     [
-        "Stitched Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_14.gif"
+      "Stitched Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_14.gif"
     ],
     [
-        "Wailing Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_18.gif"
+      "Wailing Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_18.gif"
     ],
     [
-        "Light Brown Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_17.gif"
+      "Light Brown Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_17.gif"
     ],
     [
-        "Damaged Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_23.gif"
+      "Damaged Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_23.gif"
     ],
     [
-        "Flaming Evil Coconut",
-        101,
-        "This hideous totem has strange dreams that it was once a rare plushie that smelled of dung.",
-        "spo_coconut_16.gif"
+      "Flaming Evil Coconut",
+      101,
+      "This hideous totem has strange dreams that it was once a rare plushie that smelled of dung.",
+      "spo_coconut_16.gif"
     ],
     [
-        "Seasonal Evil Coconut",
-        101,
-        "This hideous totem was a prize given out by the advent calendar in year 6.",
-        "spo_coconut_xmas.gif"
+      "Seasonal Evil Coconut",
+      101,
+      "This hideous totem was a prize given out by the advent calendar in year 6.",
+      "spo_coconut_xmas.gif"
     ],
     [
-        "One Eyed Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_19.gif"
+      "One Eyed Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_19.gif"
     ],
     [
-        "Vicious Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_20.gif"
+      "Vicious Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_20.gif"
     ],
     [
-        "Moaning Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_21.gif"
+      "Moaning Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_21.gif"
     ],
     [
-        "Sliced Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_24.gif"
+      "Sliced Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_24.gif"
     ],
     [
-        "Scorched Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_15.gif"
+      "Scorched Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_15.gif"
     ],
     [
-        "Golden Evil Coconut",
-        101,
-        "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
-        "spo_coconut_25.gif"
+      "Golden Evil Coconut",
+      101,
+      "This hideous totem can only be won from the coconut shy in the Deserted Fairground.",
+      "spo_coconut_25.gif"
     ]
-],
+  ],
+  "17": [
+    [
+      "Green Clam Shell",
+      80,
+      "If you can prise it open, you may find a glistening pearl inside!",
+      "she_giantclam.gif"
+    ],
+    [
+      "Purple Scallop Shell",
+      81,
+      "These shells are quite common, in fact you can find lots of them just lying around the Maraquan sea bed.",
+      "she_scallop2.gif"
+    ],
+    [
+      "Glossy Blue Shell",
+      82,
+      "This shell is so shiny your Neopet can almost see their reflection in it.",
+      "she_scallop1.gif"
+    ],
+    [
+      "Green Smooth Shell",
+      84,
+      "This shell is so smooth it feels silky to the touch.",
+      "she_snail.gif"
+    ],
+    [
+      "Tangerine Trumpet Shell",
+      85,
+      "This unusual coloured shell is quite rare you know.",
+      "she_trumpet.gif"
+    ],
+    [
+      "Brown Spotted Shell",
+      84,
+      "Be careful opening this one. Who knows whats inside?",
+      "she_dwivitt.gif"
+    ],
+    [
+      "Rainbow Coloured Shell",
+      88,
+      "This beautiful shell will add a splash of colour to your collection.",
+      "she_candycane.gif"
+    ],
+    [
+      "Spiky Shell",
+      85,
+      "Watch out, this shell tends to bite back!",
+      "she_shell_spiky.gif"
+    ],
+    [
+      "Crimson Spotted Shell",
+      86,
+      "So called for the deep crimson inside the shell and the silver spots on the outside.",
+      "she_conch1.gif"
+    ],
+    [
+      "Camouflage Scallop Shell",
+      87,
+      "This shell can be hard to find since it blends in with its surroundings.",
+      "she_shell_camo.gif"
+    ],
+    [
+      "Pink Curly Shell",
+      89,
+      "Extremely delicate to handle. There are very few whole Pink Curly Shells around.",
+      "she_chamber.gif"
+    ],
+    [
+      "Shiny Purple Cowry Shell",
+      87,
+      "This shell appears like it could unwrap itself if it wanted.",
+      "she_purple_tortoisecowry.gif"
+    ],
+    [
+      "Blue Spiral Seashell",
+      90,
+      "Quite a rare shell, mainly found around the Ruins of Maraqua.",
+      "she_spiral1.gif"
+    ],
+    [
+      "Faerie Wings Shell",
+      88,
+      "Amazing! How does a shell take this shape?",
+      "she_faeriewings.gif"
+    ],
+    [
+      "Spiky Orange Murex Shell",
+      88,
+      "Be careful when you touch this shell or you might regret it.",
+      "she_orange_murex.gif"
+    ],
+    [
+      "Sparkly Green Scallop Shell",
+      90,
+      "This scallop shell has so many colours that it is very unusual.",
+      "she_green_lionspaw.gif"
+    ],
+    [
+      "Dazzling Blue Mussel Shell",
+      91,
+      "This amazing shell sparkles in the light.",
+      "she_blue_mussel.gif"
+    ],
+    [
+      "Deep Seashell",
+      88,
+      "These are only found in the deepest, darkest waters of Neopia.",
+      "she_glow_bright.gif"
+    ],
+    [
+      "Purple Spiral Shell",
+      92,
+      "Purples and pinks make this shell quite pleasant to look at.",
+      "she_pinkrope.gif"
+    ],
+    [
+      "Blue and Gold Tube Shell",
+      93,
+      "This beautiful jewel like shell could almost be worn as jewellry.",
+      "she_shell_bluetube.gif"
+    ],
+    [
+      "Tiny Golden Shell",
+      94,
+      "This little shell is so small that it is very hard to find.",
+      "she_shell_tiny.gif"
+    ],
+    [
+      "Matching Pastel Shells",
+      93,
+      "Finding two shells with the same pattern is extremely rare.",
+      "she_clams.gif"
+    ],
+    [
+      "Royal Orange Cowry Shell",
+      95,
+      "Loved by everyone this beautiful shell can be very difficult to find. It never washes up in the same place twice.",
+      "she_orangulous.gif"
+    ],
+    [
+      "Purple Twirly Shell",
+      95,
+      "What an interesting specimen!",
+      "she_purple_twirl.gif"
+    ],
+    [
+      "Golden Shell",
+      98,
+      "This rare shell is found in the deepest Maraquan waters.",
+      "she_goldback.gif"
+    ]
+  ],
+  "18": [
+    [
+      "Maractite Dagger Stamp",
+      80,
+      "Stolen by Garin from the Maraquan armoury, this really is a pretty piece.",
+      "sta_maracititedagger.gif"
+    ],
+    [
+      "Piraket Stamp",
+      82,
+      "This Petpet is a favourite of many a pirate. Captain Scarblade even has one :)",
+      "sta_piraket.gif"
+    ],
+    [
+      "Seaweed Necklace Stamp",
+      83,
+      "This enchanted necklace was given to Garin by Isca and it allowed him to breathe underwater.",
+      "sta_seaweednecklace.gif"
+    ],
+    [
+      "Petty Crewmate Stamp",
+      84,
+      "He left his peaceful home for a life of adventure and swashbuckling aboard Scarblades ship.",
+      "sta_wave1pirate.gif"
+    ],
+    [
+      "Maraquan Defenders Stamp",
+      85,
+      "They had sworn to protect Maraquan no matter what the costs, and that is what they intended to do.",
+      "sta_mar_3maraquan.gif"
+    ],
+    [
+      "Pirate Attack Stamp",
+      85,
+      "When Captain Scarblade called for reinforcements, pirates of all shapes and sizes poured from the deck.",
+      "sta_mar_4pirate.gif"
+    ],
+    [
+      "Goregas Stamp",
+      87,
+      "Once a little Gulper, Goregas just kept on growing.",
+      "sta_mar_goregas.gif"
+    ],
+    [
+      "The Black Pawkeet Stamp",
+      87,
+      "Garins beloved ship that proudly sails the seas once again.",
+      "sta_mar_pawkeet.gif"
+    ],
+    [
+      "Scurvy Island Stamp",
+      88,
+      "Home to all kinds of dastardly pirate scum.",
+      "sta_mar_scurvyisland.gif"
+    ],
+    [
+      "New Maraqua Stamp",
+      88,
+      "A beautiful monument to the people of Maraquas resiliance.",
+      "sta_mar_newmaraqua.gif"
+    ],
+    [
+      "Pirate Troops Stamp",
+      89,
+      "Three of the most vicious and daring pirates under Captain Scarblades command.",
+      "sta_mar_pirates2.gif"
+    ],
+    [
+      "Maraquan Troops Stamp",
+      89,
+      "When the pirates attacked, every Maraquan that could bear arms defended their city.",
+      "sta_mar_maraquans2.gif"
+    ],
+    [
+      "Chasm Beast Stamp",
+      88,
+      "He may look small on this tiny stamp, but he is much larger in real life.",
+      "stamp_chasmbeast.gif"
+    ],
+    [
+      "The Drenched Stamp",
+      89,
+      "No one is quite sure why Maraqua would memorialize these three on a stamp.",
+      "stamp_drenched.gif"
+    ],
+    [
+      "Maraquan Charger Stamp",
+      87,
+      "This Maraquan Charger will now be forever remembered for his bravery on the field of battle.",
+      "stamp_maraquawave_3.gif"
+    ],
+    [
+      "Maraquan Blade Specialist Stamp",
+      86,
+      "Pirates might get angry if you sent them a Neomail with this stamp on it.",
+      "stamp_maraquawave_2.gif"
+    ],
+    [
+      "Garin To The Rescue Stamp",
+      90,
+      "The tide really turned for the Maraquans when Garin and his crew arrived.",
+      "sta_mar_wave4.gif"
+    ],
+    [
+      "Caylis Stamp",
+      90,
+      "Haunted by dark visions, Caylis has learned to master her special powers.",
+      "sta_mar_caylis.gif"
+    ],
+    [
+      "Swordsmaster Talek Stamp",
+      91,
+      "Loyal, trustworthy and ready to give his life for Maraqua. Talek is a true hero.",
+      "sta_mar_talek.gif"
+    ],
+    [
+      "The Revenge Stamp",
+      91,
+      "As dark and formidable as its captains heart.",
+      "sta_mar_revenge.gif"
+    ],
+    [
+      "Jacques Stamp",
+      97,
+      "Daring, dashing and best friend to Garin.",
+      "sta_mar_jacques.gif"
+    ],
+    [
+      "Garin Stamp",
+      98,
+      "The captain of the Black Pawkeet is torn between his promise to Isca and his score to settle with Captain Scarblade and his henchmen Benny.",
+      "sta_mar_garin.gif"
+    ],
+    [
+      "Isca Stamp",
+      98,
+      "Beautiful Isca is blessed with the power to forsee the future and prevent terrible events from occuring.",
+      "sta_mar_isca.gif"
+    ],
+    [
+      "Captain Scarblade Stamp",
+      99,
+      "Notorious captain of the wicked ship Revenge, just the name Captain Scarblade strikes fear into the heart of every sea-faring Neopian.",
+      "sta_mar_scarblade.gif"
+    ],
+    [
+      "King Kelpbeard Stamp",
+      99,
+      "Proud ruler of Maraqua, Kelpbeard strives for peace and happiness in his city. When the need arises though, he is an excellent warrior.",
+      "sta_mar_kelpbeard.gif"
+    ]
+  ],
   "43": [
     [
       "Young Aisha Stamp",
@@ -2331,7 +2680,7 @@
       "Jeran, in the midst of chaos!",
       "stamp_destruct_lupe3.gif"
     ],
-     [
+    [
       "Destroyed Castle Stamp",
       101,
       "An eerie scene - a castle in disrepair.",
@@ -2483,7 +2832,7 @@
       "I knew a kid named Finger once…",
       "sta_nimmofinger.gif"
     ],
-     [
+    [
       "Faerie Doll Collectors Stamp",
       101,
       "Dang, look at the price tag for just ONE of these? Oh well, gotta have them all!",
@@ -2540,458 +2889,458 @@
   ],
   "45": [
     [
-        "Kougra Iron",
-        101,
-        "Kougra Iron is a very powerful stone. Use it wisely!",
-        "tiger_iron.gif"
+      "Kougra Iron",
+      101,
+      "Kougra Iron is a very powerful stone. Use it wisely!",
+      "tiger_iron.gif"
     ],
     [
-        "Apatite and Calcite Stone",
-        101,
-        "What a mesmerizing swirl of blues and oranges...",
-        "apatite_and_calcite.gif"
+      "Apatite and Calcite Stone",
+      101,
+      "What a mesmerizing swirl of blues and oranges...",
+      "apatite_and_calcite.gif"
     ],
     [
-        "Fluorite",
-        101,
-        "Not to be confused with the ingredient for bread.",
-        "flourite.gif"
+      "Fluorite",
+      101,
+      "Not to be confused with the ingredient for bread.",
+      "flourite.gif"
     ],
     [
-        "Flower Jasper",
-        101,
-        "When polished, this aggregate rock looks like it is adorned with posies!",
-        "flower_jasper.gif"
+      "Flower Jasper",
+      101,
+      "When polished, this aggregate rock looks like it is adorned with posies!",
+      "flower_jasper.gif"
     ],
     [
-        "Amberite",
-        101,
-        "A gem that looks just like fossilized tree sap!",
-        "amberite.gif"
+      "Amberite",
+      101,
+      "A gem that looks just like fossilized tree sap!",
+      "amberite.gif"
     ],
     [
-        "Jade",
-        101,
-        "A beautiful sea-foam green gem.",
-        "jade.gif"
+      "Jade",
+      101,
+      "A beautiful sea-foam green gem.",
+      "jade.gif"
     ],
     [
-        "Jasper",
-        101,
-        "A wonderfully polished red rock.",
-        "jasper.gif"
+      "Jasper",
+      101,
+      "A wonderfully polished red rock.",
+      "jasper.gif"
     ],
     [
-        "Kyanite",
-        101,
-        "Kyanite is anisotropic - that means its hardness varies depending on the direction of applied stress!",
-        "kyanite.gif"
+      "Kyanite",
+      101,
+      "Kyanite is anisotropic - that means its hardness varies depending on the direction of applied stress!",
+      "kyanite.gif"
     ],
     [
-        "Moonstone",
-        101,
-        "Some say that moonstones were hand delivered to Neopia by the Space Faerie herself!",
-        "moonstone.gif"
+      "Moonstone",
+      101,
+      "Some say that moonstones were hand delivered to Neopia by the Space Faerie herself!",
+      "moonstone.gif"
     ],
     [
-        "Onyx",
-        101,
-        "Black and white bands span this beautiful chalcedony.",
-        "onyx.gif"
+      "Onyx",
+      101,
+      "Black and white bands span this beautiful chalcedony.",
+      "onyx.gif"
     ],
     [
-        "Orange Topaz",
-        101,
-        "Although topaz is colorless in its natural state, this specimen's impurities give it an incredible orange hue.",
-        "orange_topaz.gif"
+      "Orange Topaz",
+      101,
+      "Although topaz is colorless in its natural state, this specimen's impurities give it an incredible orange hue.",
+      "orange_topaz.gif"
     ],
     [
-        "Kougra Eye",
-        101,
-        "This gem's strirations can look like a menacing feline eye!",
-        "tiger_eye.gif"
+      "Kougra Eye",
+      101,
+      "This gem's strirations can look like a menacing feline eye!",
+      "tiger_eye.gif"
     ],
     [
-        "Aquamarine",
-        103,
-        "A pale blue beryl that invokes memories of the ocean.",
-        "aquamarine.gif"
+      "Aquamarine",
+      103,
+      "A pale blue beryl that invokes memories of the ocean.",
+      "aquamarine.gif"
     ],
     [
-        "Amethyst",
-        103,
-        "A pristine quartz crystal with a deep violet hue.",
-        "amethyst.gif"
+      "Amethyst",
+      103,
+      "A pristine quartz crystal with a deep violet hue.",
+      "amethyst.gif"
     ],
     [
-        "Emerald",
-        103,
-        "A stunningly green beryl.",
-        "emerald.gif"
+      "Emerald",
+      103,
+      "A stunningly green beryl.",
+      "emerald.gif"
     ],
     [
-        "Opal",
-        103,
-        "A fusion of pearl and amethyst! Wait... -checks notes- ...that might not be right. But still very pretty.",
-        "opal.gif"
+      "Opal",
+      103,
+      "A fusion of pearl and amethyst! Wait... -checks notes- ...that might not be right. But still very pretty.",
+      "opal.gif"
     ],
     [
-        "Apple Green Garnet",
-        103,
-        "Don't try to eat it!",
-        "apple_green_garnet.gif"
+      "Apple Green Garnet",
+      103,
+      "Don't try to eat it!",
+      "apple_green_garnet.gif"
     ],
     [
-        "Rainbow Obsidian",
-        105,
-        "The Fountain Faerie's favorite rock!",
-        "rainbow_obsidian.gif"
+      "Rainbow Obsidian",
+      105,
+      "The Fountain Faerie's favorite rock!",
+      "rainbow_obsidian.gif"
     ],
     [
-        "Peridot",
-        105,
-        "Also known as chrysolite!",
-        "peridot.gif"
+      "Peridot",
+      105,
+      "Also known as chrysolite!",
+      "peridot.gif"
     ],
     [
-        "Aurora Obsidian",
-        105,
-        "Trace impurities in this obsidian refract light with cosmological brilliance!",
-        "aurora_obsidian.gif"
+      "Aurora Obsidian",
+      105,
+      "Trace impurities in this obsidian refract light with cosmological brilliance!",
+      "aurora_obsidian.gif"
     ],
     [
-        "Suspicious Gem",
-        108,
-        "Roll for initiative!!!",
-        "d20.gif"
+      "Suspicious Gem",
+      108,
+      "Roll for initiative!!!",
+      "d20.gif"
     ],
     [
-        "Black Opal",
-        108,
-        "This gorgeous variety of opal has a black tint due to trace amounts of iron oxide.",
-        "black_opal.gif"
+      "Black Opal",
+      108,
+      "This gorgeous variety of opal has a black tint due to trace amounts of iron oxide.",
+      "black_opal.gif"
     ],
     [
-        "Sapphire",
-        112,
-        "The most stunning blue you can find in the world of gems.",
-        "sapphire.gif"
+      "Sapphire",
+      112,
+      "The most stunning blue you can find in the world of gems.",
+      "sapphire.gif"
     ],
     [
-        "Small Ruby",
-        112,
-        "Ruby-duby!",
-        "rubyrock.gif"
+      "Small Ruby",
+      112,
+      "Ruby-duby!",
+      "rubyrock.gif"
     ],
     [
-        "Diamond",
-        115,
-        "The crème de la crème of the gem world. Look at that sparkle!",
-        "diamond.gif"
+      "Diamond",
+      115,
+      "The crème de la crème of the gem world. Look at that sparkle!",
+      "diamond.gif"
     ]
   ],
   "46": [
     [
-        "Limestone",
-        101,
-        "Surprisingly low in vitamin C.",
-        "limestone.gif"
+      "Limestone",
+      101,
+      "Surprisingly low in vitamin C.",
+      "limestone.gif"
     ],
     [
-        "Chunks of Clay",
-        101,
-        "Pliable - endless possibilities of form!",
-        "clay_chunks.gif"
+      "Chunks of Clay",
+      101,
+      "Pliable - endless possibilities of form!",
+      "clay_chunks.gif"
     ],
     [
-        "Striped Rock",
-        101,
-        "Stripes!",
-        "striped_rock.gif"
+      "Striped Rock",
+      101,
+      "Stripes!",
+      "striped_rock.gif"
     ],
     [
-        "Speckled Rock",
-        101,
-        "Specks!",
-        "speckled_rock.gif"
+      "Speckled Rock",
+      101,
+      "Specks!",
+      "speckled_rock.gif"
     ],
     [
-        "Red Speckled Rock",
-        101,
-        "Specks - now with more red!",
-        "red_speckled_rock.gif"
+      "Red Speckled Rock",
+      101,
+      "Specks - now with more red!",
+      "red_speckled_rock.gif"
     ],
     [
-        "Bits of Gravel",
-        101,
-        "It's gravel. Hooray!",
-        "gravel_chunks.gif"
+      "Bits of Gravel",
+      101,
+      "It's gravel. Hooray!",
+      "gravel_chunks.gif"
     ],
     [
-        "Obsidian",
-        102,
-        "Volcanic glass. Be careful - it can be incredibly sharp!",
-        "obsidian.gif"
+      "Obsidian",
+      102,
+      "Volcanic glass. Be careful - it can be incredibly sharp!",
+      "obsidian.gif"
     ],
     [
-        "Amber",
-        102,
-        "Fossilized tree sap! Be VERY careful of Moquots carrying prehistoric dinosaur DNA.",
-        "amber.gif"
+      "Amber",
+      102,
+      "Fossilized tree sap! Be VERY careful of Moquots carrying prehistoric dinosaur DNA.",
+      "amber.gif"
     ],
     [
-        "Blue Agate",
-        102,
-        "Vibrant blue chalcedony.",
-        "blue_agate.gif"
+      "Blue Agate",
+      102,
+      "Vibrant blue chalcedony.",
+      "blue_agate.gif"
     ],
     [
-        "Citrine",
-        102,
-        "Surprisingly low in vitamin C.",
-        "citrine.gif"
+      "Citrine",
+      102,
+      "Surprisingly low in vitamin C.",
+      "citrine.gif"
     ],
     [
-        "Lemon Quartz",
-        102,
-        "Surprisingly low in vitamin C.",
-        "lemon_quartz.gif"
+      "Lemon Quartz",
+      102,
+      "Surprisingly low in vitamin C.",
+      "lemon_quartz.gif"
     ],
     [
-        "Ulexite",
-        103,
-        "A milky white crystal.",
-        "ulexite.gif"
+      "Ulexite",
+      103,
+      "A milky white crystal.",
+      "ulexite.gif"
     ],
     [
-        "Grundenite",
-        103,
-        "Named for the professor who discovered it - Dr. Grundy Grundo Grundensen!",
-        "grundenite.gif"
+      "Grundenite",
+      103,
+      "Named for the professor who discovered it - Dr. Grundy Grundo Grundensen!",
+      "grundenite.gif"
     ],
     [
-        "Chunks of Redstone",
-        103,
-        "Maybe useful for circuitry?",
-        "redrock_chunks.gif"
+      "Chunks of Redstone",
+      103,
+      "Maybe useful for circuitry?",
+      "redrock_chunks.gif"
     ],
     [
-        "Rose Quartz",
-        103,
-        "A bubblegum pink shade of quartz.",
-        "rose_quartz.gif"
+      "Rose Quartz",
+      103,
+      "A bubblegum pink shade of quartz.",
+      "rose_quartz.gif"
     ],
     [
-        "Turquoise",
-        103,
-        "Its intense blues are owed to its copper content!",
-        "turquoise.gif"
+      "Turquoise",
+      103,
+      "Its intense blues are owed to its copper content!",
+      "turquoise.gif"
     ],
     [
-        "Morganite",
-        103,
-        "A beautiful pink beryl!",
-        "morganite.gif"
+      "Morganite",
+      103,
+      "A beautiful pink beryl!",
+      "morganite.gif"
     ],
     [
-        "Quartz",
-        105,
-        "Piezoelectric? Pizza electric",
-        "quartz.gif"
+      "Quartz",
+      105,
+      "Piezoelectric? Pizza electric",
+      "quartz.gif"
     ],
     [
-        "Purple Agate",
-        105,
-        "A geode with a deeply comforting purple hue.",
-        "purple_agate.gif"
+      "Purple Agate",
+      105,
+      "A geode with a deeply comforting purple hue.",
+      "purple_agate.gif"
     ],
     [
-        "Gold Ore Rock",
-        106,
-        "Wow, lucky find! This might need some refining.",
-        "gold_ore_rock.gif"
+      "Gold Ore Rock",
+      106,
+      "Wow, lucky find! This might need some refining.",
+      "gold_ore_rock.gif"
     ],
     [
-        "Coprolite",
-        108,
-        "Thankfully not too smelly.",
-        "coprolite.gif"
+      "Coprolite",
+      108,
+      "Thankfully not too smelly.",
+      "coprolite.gif"
     ],
     [
-        "Plant Fossil",
-        109,
-        "Wow, this must have been some kind of fern!",
-        "plant_fossil.gif"
+      "Plant Fossil",
+      109,
+      "Wow, this must have been some kind of fern!",
+      "plant_fossil.gif"
     ],
     [
-        "Shell Fossil",
-        109,
-        "Often sold by the sea shore.",
-        "shell_fossil.gif"
+      "Shell Fossil",
+      109,
+      "Often sold by the sea shore.",
+      "shell_fossil.gif"
     ],
     [
-        "Tooth Fossil",
-        112,
-        "Someone call the Tooth Faerie...",
-        "tooth_fossil.gif"
+      "Tooth Fossil",
+      112,
+      "Someone call the Tooth Faerie...",
+      "tooth_fossil.gif"
     ],
     [
-        "Footprint Fossil",
-        115,
-        "Wow, that is a big foot!",
-        "footprint_fossil.gif"
+      "Footprint Fossil",
+      115,
+      "Wow, that is a big foot!",
+      "footprint_fossil.gif"
     ]
   ],
   "47": [
     [
-        "Empty Husk",
-        101,
-        "Just an empty husk.",
-        "cicadahusk_stamp.gif"
+      "Empty Husk",
+      101,
+      "Just an empty husk.",
+      "cicadahusk_stamp.gif"
     ],
     [
-        "Neohome Fly",
-        101,
-        "Ever wonder what was in Fantastic Fly Pie?",
-        "housefly_stamp.gif"
+      "Neohome Fly",
+      101,
+      "Ever wonder what was in Fantastic Fly Pie?",
+      "housefly_stamp.gif"
     ],
     [
-        "Lacewing",
-        101,
-        "Look at it's beautiful delicate wings.",
-        "lacewing_stamp.gif"
+      "Lacewing",
+      101,
+      "Look at it's beautiful delicate wings.",
+      "lacewing_stamp.gif"
     ],
     [
-        "Common Desert Collectable Scarab",
-        85,
-        "This fancy scarab has an ornamental design.",
-        "coi_desertscarab_slim.gif"
+      "Common Desert Collectable Scarab",
+      85,
+      "This fancy scarab has an ornamental design.",
+      "coi_desertscarab_slim.gif"
     ],
     [
-        "Noisy Sheeshoo Bug",
-        101,
-        "Some love the noise they make! No idea why though.",
-        "cicada_stamp.gif"
+      "Noisy Sheeshoo Bug",
+      101,
+      "Some love the noise they make! No idea why though.",
+      "cicada_stamp.gif"
     ],
     [
-        "Taffi Moth",
-        101,
-        "Probably don't eat it.",
-        "roseymaplemoth_stamp.gif"
+      "Taffi Moth",
+      101,
+      "Probably don't eat it.",
+      "roseymaplemoth_stamp.gif"
     ],
     [
-        "Basic Fringed Collectable Scarab",
-        89,
-        "This scarab is covered in a fancy fringe!",
-        "coi_scarab_4.gif"
+      "Basic Fringed Collectable Scarab",
+      89,
+      "This scarab is covered in a fancy fringe!",
+      "coi_scarab_4.gif"
     ],
     [
-        "Sapphire Flutterfly",
-        101,
-        "With wings that glisten like... a sapphire!",
-        "bluemorph_stamp.gif"
+      "Sapphire Flutterfly",
+      101,
+      "With wings that glisten like... a sapphire!",
+      "bluemorph_stamp.gif"
     ],
     [
-        "Simple Red Collectable Scarab",
-        91,
-        "This scarab is mostly found during the twilight hours.",
-        "coi_red_scarabs.gif"
+      "Simple Red Collectable Scarab",
+      91,
+      "This scarab is mostly found during the twilight hours.",
+      "coi_red_scarabs.gif"
     ],
     [
-        "Elegant Moth",
-        101,
-        "Look at this lovely lady.",
-        "whitemoth_stamp.gif"
+      "Elegant Moth",
+      101,
+      "Look at this lovely lady.",
+      "whitemoth_stamp.gif"
     ],
     [
-        "Fluttering Shiny Bug",
-        101,
-        "According to all known laws of aviation, there is no way a bug should be able to fly... in space!",
-        "damselfly_stamp.gif"
+      "Fluttering Shiny Bug",
+      101,
+      "According to all known laws of aviation, there is no way a bug should be able to fly... in space!",
+      "damselfly_stamp.gif"
     ],
     [
-        "Armoured Tonu Beetle",
-        101,
-        "This beetle has a HUGE horn!",
-        "rhino_stamp.gif"
+      "Armoured Tonu Beetle",
+      101,
+      "This beetle has a HUGE horn!",
+      "rhino_stamp.gif"
     ],
     [
-        "Jewelled Weevil",
-        101,
-        "The secret ingrediant to Weevil Coffee.",
-        "weevil_stamp.gif"
+      "Jewelled Weevil",
+      101,
+      "The secret ingrediant to Weevil Coffee.",
+      "weevil_stamp.gif"
     ],
     [
-        "Uncommon Blue Collectable Scarab",
-        95,
-        "You won't see this scarab often so make sure you get it when you see it!",
-        "coi_scarab_3.gif"
+      "Uncommon Blue Collectable Scarab",
+      95,
+      "You won't see this scarab often so make sure you get it when you see it!",
+      "coi_scarab_3.gif"
     ],
     [
-        "Spotted Longhorn Beetle",
-        101,
-        "Are they antennas or horns?",
-        "longhorn_stamp.gif"
+      "Spotted Longhorn Beetle",
+      101,
+      "Are they antennas or horns?",
+      "longhorn_stamp.gif"
     ],
     [
-        "Pteriwing Butterfly",
-        101,
-        "It is as big as a Pteri wing!",
-        "birdwing_stamp.gif"
+      "Pteriwing Butterfly",
+      101,
+      "It is as big as a Pteri wing!",
+      "birdwing_stamp.gif"
     ],
     [
-        "Greater Green Collectable Scarab",
-        93,
-        "This beautiful green scarab has a fascinating pattern on its back that is quite hypnotising.",
-        "coi_desertscarab_green.gif"
+      "Greater Green Collectable Scarab",
+      93,
+      "This beautiful green scarab has a fascinating pattern on its back that is quite hypnotising.",
+      "coi_desertscarab_green.gif"
     ],
     [
-        "Dazzling Verdant Collectable Scarab",
-        98,
-        "This dazzling scarab is beautiful to look at. You are very lucky if you find one!",
-        "coi_verdant_scarab.gif"
+      "Dazzling Verdant Collectable Scarab",
+      98,
+      "This dazzling scarab is beautiful to look at. You are very lucky if you find one!",
+      "coi_verdant_scarab.gif"
     ],
     [
-        "Kreludor Moth",
-        101,
-        "Some say their bushy antennae are for receiving signals from Dr. Sloth.",
-        "lunamoth_stamp.gif"
+      "Kreludor Moth",
+      101,
+      "Some say their bushy antennae are for receiving signals from Dr. Sloth.",
+      "lunamoth_stamp.gif"
     ],
     [
-        "Stick Bug",
-        101,
-        "Are we sure this is actually a bug and not a stick?",
-        "stickbug_stamp.gif"
+      "Stick Bug",
+      101,
+      "Are we sure this is actually a bug and not a stick?",
+      "stickbug_stamp.gif"
     ],
     [
-        "Spotted Red Collectable Scarab",
-        96,
-        "The spots on this Scarabs back scare away its enemies!",
-        "coi_dotted_scarabs.gif"
+      "Spotted Red Collectable Scarab",
+      96,
+      "The spots on this Scarabs back scare away its enemies!",
+      "coi_dotted_scarabs.gif"
     ],
     [
-        "Pinching Beetle",
-        101,
-        "That's what it does, it pinches.",
-        "stag_stamp.gif"
+      "Pinching Beetle",
+      101,
+      "That's what it does, it pinches.",
+      "stag_stamp.gif"
     ],
     [
-        "Trilo Bite Beetle",
-        101,
-        "This beetle is almost as old as Tyrannia!",
-        "platerodrilus_stamp.gif"
+      "Trilo Bite Beetle",
+      101,
+      "This beetle is almost as old as Tyrannia!",
+      "platerodrilus_stamp.gif"
     ],
     [
-        "Magmara Moth",
-        101,
-        "This is a giant! Among bugs, at least.",
-        "atlasmoth_stamp.gif"
+      "Magmara Moth",
+      101,
+      "This is a giant! Among bugs, at least.",
+      "atlasmoth_stamp.gif"
     ],
     [
-        "Large Black Collectable Scarab",
-        99,
-        "This exceptionally large scarab has a mood as dark as its exoskeleton.",
-        "coi_large_black_scarab.gif"
+      "Large Black Collectable Scarab",
+      99,
+      "This exceptionally large scarab has a mood as dark as its exoskeleton.",
+      "coi_large_black_scarab.gif"
     ]
   ]
 }

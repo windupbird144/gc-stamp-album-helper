@@ -277,7 +277,9 @@ function removePrefix(url) {
             [9]: "/lost-desert-album-avatar-list/",
             [10]: "/battledome-album-avatar-list/",
             [12]: "/battle-for-meridell-album-avatar-list/",
-            [13]: "/neoquest-ii-album-avatar-list/"
+            [13]: "/neoquest-ii-album-avatar-list/",
+            [17]: "/sea-shells-album-avatar-list/",
+            [18]: "/maraquan-album-avatar-list/"
         }
 
         const jellyneoLink = jellyneoLinks[page]
